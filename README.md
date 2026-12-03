@@ -4,7 +4,7 @@ Self-training, label spreading and co-training compared against a supervised
 baseline for detecting machine faults from sensor data (temperature,
 vibration, current) when labels are scarce.
 
-**Context:** B.Tech major project (group project), Sri Indu Institute of
+**Context:** B.Tech major project, Sri Indu Institute of
 Engineering and Technology, 2025–26. This repository contains only the
 machine-learning code (not the web dashboard).
 
